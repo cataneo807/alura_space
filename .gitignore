@@ -1,0 +1,104 @@
+# ===============================
+# .gitignore para projetos Django/Python
+# ===============================
+
+# Arquivos de banco e logs
+*.log
+db.sqlite3
+db.sqlite3-journal
+
+# Ambientes virtuais
+.env
+.venv
+env/
+venv/
+Env/
+Venv/
+env.bak/
+venv.bak/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Compilação / Distribuição
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Pip
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Testes e cobertura
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+
+# Traduções
+*.mo
+*.pot
+
+# Documentação
+docs/_build/
+site/
+
+# IDEs e editores
+.vscode/
+.idea/
+.spyderproject
+.spyproject
+.ropeproject
+
+# Jupyter / IPython
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# Mypy / Pyre / Pytype
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+
+# Outras ferramentas
+celerybeat-schedule
+celerybeat.pid
+cython_debug/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Django estáticos e mídia
+staticfiles/
+media/
+
+# Arquivo de configuração local
+local_settings.py
